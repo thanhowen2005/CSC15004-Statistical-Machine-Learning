@@ -1,0 +1,13 @@
+torch
+torchvision
+torchmetrics
+ultralytics
+pycocotools
+Pillow
+opencv-python
+PyYAML
+numpy
+pandas
+matplotlib
+jupyter
+tensorboard
