@@ -158,7 +158,7 @@ python train.py  # This will only run the test/evaluation phase
 
 ## Pretrained Weights
 
-Download the pre-trained model checkpoints from [Google Drive](https://drive.google.com/drive/folders/1xKy4DiF6YLgKaefhj9x7RlYqAibI1Bmg?usp=drive_link).
+Download the pre-trained model checkpoints from [Google Drive](https://drive.google.com/drive/folders/1dYABAyyHPq0kPfggEGPspsJjK3OrpfAD?usp=sharing).
 
 Each model's pretrained weights should be placed in the corresponding directory:
 
