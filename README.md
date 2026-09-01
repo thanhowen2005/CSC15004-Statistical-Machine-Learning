@@ -24,6 +24,8 @@ pip install -r requirements.txt
 submission/
 ├── Data_Preparation/          # Data preparation scripts and notebooks
 ├── Docs/                      # Documentation and reports
+│   ├── report.pdf            # Detailed project report
+│   └── slide.pdf             # Presentation slides
 ├── Models/                    # Source code and model configurations
 │   ├── Faster-RCNN-R50/      # Faster R-CNN model
 │   │   ├── config.py         # Training configuration
@@ -41,6 +43,10 @@ submission/
 │       ├── config.py
 │       ├── train.py
 │       └── data_YOLO/
+├── source/                    # Web application (backend + frontend)
+│   ├── backend/              # REST API server
+│   └── frontend/             # Web interface
+└── README.md                 # Project documentation
 ```
 
 ## Getting Dataset
@@ -179,9 +185,8 @@ Models/Yolo26m/runs/detect/outputs/yolo26/weights/best.pt
 Update the `best_weight_path` in `config.py` if your checkpoint locations differ from the defaults.
 
 ## Video Demo
+Check out the demonstration of the models and web application in action:
 
-Check out the demonstration of the models in action:
-
-**[Add your video demo link here]**
+**[▶️ Watch the PPE Gate Video Demo on YouTube](https://www.youtube.com/watch?v=NxU0uqKq4xI)**
 
 ---
