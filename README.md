@@ -162,9 +162,9 @@ python train.py  # This will only run the test/evaluation phase
 
 **Note:** When `only_test = True`, the script will skip training and directly evaluate the model using the checkpoint specified in `best_weight_path`. Make sure the checkpoint path exists before running.
 
-## Pretrained Weights
+## Weights
 
-Download the pre-trained model checkpoints from [Google Drive](https://drive.google.com/drive/folders/1dYABAyyHPq0kPfggEGPspsJjK3OrpfAD?usp=sharing).
+Download the model checkpoints from [Google Drive](https://drive.google.com/drive/folders/1dYABAyyHPq0kPfggEGPspsJjK3OrpfAD?usp=sharing).
 
 Each model's pretrained weights should be placed in the corresponding directory:
 
