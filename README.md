@@ -21,7 +21,7 @@ pip install -r requirements.txt
 ## Directory Structure
 
 ```
-submission/
+23127447_23127451/
 ├── Data_Preparation/          # Data preparation scripts and notebooks
 ├── Docs/                      # Documentation and reports
 │   ├── report.pdf            # Detailed project report
