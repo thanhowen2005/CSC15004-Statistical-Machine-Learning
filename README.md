@@ -43,6 +43,7 @@ pip install -r requirements.txt
 │       ├── config.py
 │       ├── train.py
 │       └── data_YOLO/
+├── Weights/                   # model weights
 ├── source/                    # Web application (backend + frontend)
 │   ├── backend/              # REST API server
 │   └── frontend/             # Web interface
